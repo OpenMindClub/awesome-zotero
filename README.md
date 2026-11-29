@@ -220,6 +220,8 @@ Community-maintained navigation to the Zotero 7 ecosystem. Focused on high-quali
 - [ZoteroDuplicatesMerger](https://github.com/frangoud/ZoteroDuplicatesMerger)
 - [Zoplicate](https://github.com/Polygon/zoplicate)
 - [Attachment Scanner](https://github.com/retorquere/zotero-attachment-scanner)
+- [Byline Finder](https://github.com/soheilsa-dev/byline-finder)
+  Fills in missing webpage authors and publication dates from the saved snapshot, the live page or the Internet Archive, and creates parent items from PDFs, with sources shown and undo.
 
 If you're planning a large-scale cleanup of an old library, a recommended sequence is:
 Back up the library → use Linter to normalize metadata → use ZoteroDuplicatesMerger and Zoplicate for de-duplication → use Attachment Scanner to detect missing attachments and duplicate files.
