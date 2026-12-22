@@ -249,6 +249,9 @@
 - [PapersGPT for Zotero](https://github.com/papersgpt/papersgpt-for-zotero)
   以对话形式阅读 PDF, 支持多家 LLM 服务，并通过 MCP 将 Zotero 暴露给其他客户端。
 
+- [Agent for Research](https://github.com/ZakeryZhu/Agent-for-Research)
+  **让你的 AI 智能体读懂你的 Zotero 文献库。** 直连 Codex、Claude Code、DeepSeek Harness 或 Antigravity，也可以用自己的 API Key 调用模型。跨收藏夹选几篇论文，比较观点、追问分歧，写综述时点引用就能回到 PDF 原页核对。支持 Zotero 8–11。
+
 - [Zotero-TLDR](https://github.com/syt2/Zotero-TLDR)
   自动从 Semantic Scholar 获取 TLDR 摘要，提供快速了解文献内容的入口。
 
