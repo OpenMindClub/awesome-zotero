@@ -249,6 +249,9 @@ Back up the library → use Linter to normalize metadata → use ZoteroDuplicate
 - [PapersGPT for Zotero](https://github.com/papersgpt/papersgpt-for-zotero)
   Enables conversational reading of PDFs. Supports multiple LLM providers and exposes Zotero via MCP to other clients.
 
+- [Agent for Research](https://github.com/ZakeryZhu/Agent-for-Research)
+  **Bring your AI agent into your Zotero library.** Connect Codex, Claude Code, DeepSeek Harness or Antigravity directly, or use your own API key. Compare papers across collections, find where they disagree and click a citation to check the passage in the PDF. Supports Zotero 8–11.
+
 - [Zotero-TLDR](https://github.com/syt2/Zotero-TLDR)
   Automatically fetches TLDR-style summaries from Semantic Scholar to give you a quick overview of a paper.
 
