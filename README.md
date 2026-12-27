@@ -241,6 +241,9 @@ Back up the library → use Linter to normalize metadata → use ZoteroDuplicate
 - [zotero-inspire](https://github.com/inspirehep/zotero-inspire)
   Deep integration with INSPIRE-HEP for high-energy physics and related fields; a common tool in that community.
 
+- [Research Atlas](https://github.com/soheilsa-dev/research-atlas)
+  Shows the 10 papers most related to the selected item as a simple graph, with a ranked list of all related papers from OpenAlex, Crossref, PubMed and other databases. For Zotero 11.
+
 ### AI and large-language-model integration
 
 - [Awesome GPT for Zotero](https://github.com/MuiseDestiny/zotero-gpt)
